@@ -15,7 +15,7 @@ Gradle (Kotlin DSL):
 
 ```kotlin
 dependencies {
-    implementation("org.tectonicus:jnbt:2.0.0")
+    implementation("org.tectonicus:jnbt:2.0.1")
 }
 ```
 
@@ -25,7 +25,7 @@ Maven:
 <dependency>
     <groupId>org.tectonicus</groupId>
     <artifactId>jnbt</artifactId>
-    <version>2.0.0</version>
+    <version>2.0.1</version>
 </dependency>
 ```
 
@@ -134,6 +134,10 @@ This compiles the library, runs the tests and checks the Javadoc. To also test a
 writing it back reproduces the file exactly.
 
 ## Version history
+
+### 2.0.1 (Tectonicus)
+
+- (Matej Darebnik) Improved GZip and Deflate read performance by buffering decompressed data.
 
 ### 2.0.0 (Tectonicus)
 
